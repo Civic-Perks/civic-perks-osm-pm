@@ -4,7 +4,7 @@
   "iso": "PM",
   "name": "Saint Pierre and Miquelon"
  },
- "at": "2026-12-07T19:52:35Z",
+ "at": "2026-12-22T04:07:33Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
@@ -22,6 +22,8 @@
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
   "count": 46,
   "parts": [
    {
@@ -32,9 +34,16 @@
     "north": 47.1378
    }
   ],
-  "bytes": 3773,
-  "row": "[id, lat, lon, name, kind]",
-  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot"
+  "bytes": 3773
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-22T04:07:33Z",
+  "count": 8,
+  "routes": 4,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-pm",
  "repositoryOf": 1,

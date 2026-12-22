@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "PM",
+  "name": "Saint Pierre and Miquelon"
+ },
+ "at": "2026-12-22T04:07:33Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 8,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 8,
+   "bytes": 1063,
+   "south": 46.7728,
+   "north": 47.1019
+  }
+ ],
+ "bytes": 1063,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 4,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 4,
+    "bytes": 1020
+   }
+  ],
+  "bytes": 1020,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}
